@@ -19,7 +19,7 @@ I’m a Kraków-based engineer with 15 years of experience building software and
 - 🧪 Browser automation: [GPD Project](https://github.com/dareknowak/gpdproject) (Playwright and Ruby) · [Protractor Demo](https://github.com/dareknowak/protractordemo) (AngularJS).
 
 ### 🔒 Projects with private code
-- 🚲 **Perypetie Krakowskich Rowerzystów** — I photograph gaps in Kraków’s cycling network and revisit the same spots after roadworks to see what’s improved. [perypetiekrakowskichrowerzystow.pl](https://perypetiekrakowskichrowerzystow.pl)
+- 🚲 **Perypetie Krakowskich Rowerzystów** — I write about Kraków from a cyclist’s perspective, covering cycling infrastructure, new investment projects, road safety and the everyday challenges cyclists face. [perypetiekrakowskichrowerzystow.pl](https://perypetiekrakowskichrowerzystow.pl)
 - 🏘️ **Sąsiedzko** — an app for residential communities to manage resident requests.
 
 ### 🤝 Connect
@@ -43,7 +43,7 @@ Jestem inżynierem z Krakowa, mam 15 lat doświadczenia w tworzeniu oprogramowan
 - 🧪 Testy przeglądarkowe: [GPD Project](https://github.com/dareknowak/gpdproject) (Playwright i Ruby) · [Protractor Demo](https://github.com/dareknowak/protractordemo) (AngularJS).
 
 ### 🔒 Projekty z prywatnym kodem źródłowym
-- 🚲 **Perypetie Krakowskich Rowerzystów** — Pokazuję, gdzie w Krakowie urywają się trasy rowerowe. Po remontach wracam z aparatem, żeby sprawdzić, co się poprawiło. [perypetiekrakowskichrowerzystow.pl](https://perypetiekrakowskichrowerzystow.pl)
+- 🚲 **Perypetie Krakowskich Rowerzystów** — Pokazuję Kraków z perspektywy rowerzysty. Piszę o infrastrukturze rowerowej, nowych inwestycjach, bezpieczeństwie na drogach i codziennych problemach rowerzystów. [perypetiekrakowskichrowerzystow.pl](https://perypetiekrakowskichrowerzystow.pl)
 - 🏘️ **Sąsiedzko** — aplikacja dla wspólnot mieszkaniowych do obsługi zgłoszeń mieszkańców.
 
 ### 🤝 Kontakt
