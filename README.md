@@ -18,8 +18,9 @@ I’m a Kraków-based engineer with 15 years of experience building software and
 - 🖥️ [macOS NAS Disk Mount](https://github.com/dareknowak/macos-nas-diskmount) — Bash and Python automation that keeps SMB NAS shares mounted on macOS.
 - 🧪 Browser automation: [GPD Project](https://github.com/dareknowak/gpdproject) (Playwright and Ruby) · [Protractor Demo](https://github.com/dareknowak/protractordemo) (AngularJS).
 
-### 🔒 Private business project
-**Sąsiedzko** — an app for residential communities to manage resident requests. Its repository is private.
+### 🔒 Projects with private code
+- 🚲 **Perypetie Krakowskich Rowerzystów** — I’m building a searchable archive of stories about cycling in Kraków at [perypetiekrakowskichrowerzystow.pl](https://perypetiekrakowskichrowerzystow.pl).
+- 🏘️ **Sąsiedzko** — an app for residential communities to manage resident requests.
 
 ### 🤝 Connect
 [GitHub](https://github.com/dareknowak) · [LinkedIn](https://www.linkedin.com/in/darek-nowak-98024557)
@@ -41,8 +42,9 @@ Jestem inżynierem z Krakowa, mam 15 lat doświadczenia w tworzeniu oprogramowan
 - 🖥️ [macOS NAS Disk Mount](https://github.com/dareknowak/macos-nas-diskmount) — automatyzacja w Bashu i Pythonie, która utrzymuje zamontowane udziały SMB na macOS.
 - 🧪 Testy przeglądarkowe: [GPD Project](https://github.com/dareknowak/gpdproject) (Playwright i Ruby) · [Protractor Demo](https://github.com/dareknowak/protractordemo) (AngularJS).
 
-### 🔒 Prywatny projekt biznesowy
-**Sąsiedzko** — aplikacja dla wspólnot mieszkaniowych do obsługi zgłoszeń mieszkańców. Repozytorium pozostaje prywatne.
+### 🔒 Projekty z prywatnym kodem źródłowym
+- 🚲 **Perypetie Krakowskich Rowerzystów** — pod adresem [perypetiekrakowskichrowerzystow.pl](https://perypetiekrakowskichrowerzystow.pl) tworzę archiwum historii o jeździe rowerem po Krakowie z wyszukiwarką.
+- 🏘️ **Sąsiedzko** — aplikacja dla wspólnot mieszkaniowych do obsługi zgłoszeń mieszkańców.
 
 ### 🤝 Kontakt
 [GitHub](https://github.com/dareknowak) · [LinkedIn](https://www.linkedin.com/in/darek-nowak-98024557)
